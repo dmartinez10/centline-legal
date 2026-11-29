@@ -24,7 +24,7 @@ nav a{display:inline-block;min-height:48px;line-height:48px;margin-right:20px}
 <p class="brand">Centline</p>
 
 <h1>Privacy policy</h1>
-<p class="meta">Draft 9, updated 2026-11-27</p>
+<p class="meta">Draft 10, updated 2026-11-29</p>
 <h2>Who we are</h2>
 <p>Centline is an app for owner operators and small carriers, made by Centline LLC, a Iowa limited liability company (&quot;we&quot;). In the App Store and Google Play, Centline is published by David Guillermo Martinez for Centline LLC. This policy says what Centline keeps, why, who else handles it, and how to have it deleted. Questions go to support@centline.co.</p>
 <h2>What Centline keeps</h2>
@@ -39,6 +39,7 @@ nav a{display:inline-block;min-height:48px;line-height:48px;margin-right:20px}
 <p>Receipt photos you take or pick, and the numbers saved from them. A receipt can show part of a card number, a name or an address, so treat it as private.</p>
 <p>The weekly trip records you send and the IFTA quarters you file, kept as they were sent.</p>
 <p>A record of changes: who changed what and when, so a record can be trusted in an audit.</p>
+<p>If you are an owner and allow notifications, your phone's push token: a code Apple gives your phone so a notification can find it. It is kept only for that, and is not in our nightly copies.</p>
 <h2>What stays on your phone</h2>
 <p>Centline keeps a copy of your entries on your phone so it works with no signal, and sends them when it has signal again.</p>
 <p>App lock uses Face ID, your fingerprint or your passcode through your phone. Centline never receives your face, your fingerprint or your passcode.</p>
@@ -51,6 +52,7 @@ nav a{display:inline-block;min-height:48px;line-height:48px;margin-right:20px}
 <p>Each night GitHub runs a job that makes a locked copy of everything above, and Cloudflare stores it. Only we hold the key that opens it. Each copy is deleted within 30 days.</p>
 <p>Anthropic, the company that makes Claude, reads receipt photos, rate confirmations, and papers or text you share to Centline to read, but only if you say Yes when Centline asks. Each person who signs in answers for themselves; an owner's Yes is not a driver's. For a receipt, Centline sends the photo and Claude reads the date, total, gallons and state. For a rate confirmation, Centline sends the whole rate confirmation, every page of it, with whatever is printed on it, such as a driver's name and phone, the truck number and the MC number, and Claude reads the broker, load number, rate, stops and days. For a paper or text you share to Centline, such as a bill for parts or a broker's payment notice, Centline sends the whole paper or text, and Claude reads whether it is money out or money in, the amount, the day, who it is from or who paid, what it was for, and any invoice or load numbers on it. Papers you keep in Centline without asking it to read them, such as a W-9 or a signed BOL, are never sent to Anthropic. You check every number before it is saved. Under Anthropic's commercial terms, Anthropic may not train its models on what we send. Anthropic says it deletes what it receives within 30 days, unless it must keep it longer to enforce its usage policy or by law. You can change your answer at any time in Settings, under &quot;Centline reads receipts, rate confirmations and shared papers&quot;. With No, you type the numbers yourself and nothing is sent to Anthropic.</p>
 <p>Sentry receives crash reports so we can fix what breaks: the phone model, its system version, the app version and where in the app the crash happened. Before a report leaves your phone, Centline removes email addresses, links and long numbers. Crash reports are not tied to your account.</p>
+<p>Expo (650 Industries, Inc.) runs the push service that tells an owner when a driver saves Delivered on a load, and hands the notification to Apple, which shows it on his iPhone. It goes only to an owner of that business who allows notifications, never to a driver. Centline sends Expo his phone's push token, the title Centline, the words &quot;Example Driver delivered load 4773.&quot;, with the driver's name as it is saved in the business and the load number, and the ids of the business and the load. It carries no place and no money. For now this is on iPhone only.</p>
 <p>Each of these companies handles your information only to provide its service to us, under its own terms, which protect it at least as well as this policy.</p>
 <h2>Who in your business sees what</h2>
 <p>A business only ever sees its own information.</p>
@@ -62,6 +64,7 @@ nav a{display:inline-block;min-height:48px;line-height:48px;margin-right:20px}
 <h2>How long it is kept</h2>
 <p>Your business's information is kept until the owner deletes the business. Deleting a receipt or a paper in the app hides it, but the file is kept for an audit until the business is deleted.</p>
 <p>IFTA asks carriers to keep their records for 4 years, and the law asks a carrier to keep a driver's CDL and medical card for 3 years after he leaves. So when a business is deleted, Centline keeps those records locked away for that long, then deletes them (Deleting your account says which). Save copies of anything you may need before deleting a business.</p>
+<p>A phone's push token is removed from our server when you sign out on that phone (with no signal, as soon as it has signal again) and when your account is deleted. It is never in our nightly copies. Expo and Apple handle a notification only to deliver it.</p>
 <h2>Deleting your account</h2>
 <p>You can delete your account in the app: Settings, Delete my account. You can also write to support@centline.co from the email address you sign in with.</p>
 <p>When an owner deletes his account, every business he alone owns closes at once. For 7 days it is read only: he and his drivers can still make their file, and he can undo it by signing in. Then the business is deleted: loads, invoices, brokers, weekly trip records, other papers and the sign ins of everyone in it. Copies we keep are gone within 30 days.</p>
@@ -71,6 +74,7 @@ nav a{display:inline-block;min-height:48px;line-height:48px;margin-right:20px}
 <p>More at <a href="https://dmartinez10.github.io/centline-legal/delete.html">https://dmartinez10.github.io/centline-legal/delete.html</a>.</p>
 <h2>Your choices</h2>
 <p>You can change the Centline answer, turn app lock on or off, and sign out on every phone, all in Settings.</p>
+<p>An owner can turn off the delivery notification in Settings, under Reminders, or in the phone's own notification settings.</p>
 <p>You can make a copy of your information yourself: Settings, Export my data.</p>
 <p>You can ask for a copy of your information, or ask us to correct it, by writing to support@centline.co. We answer within 30 days.</p>
 <h2>Security</h2>
